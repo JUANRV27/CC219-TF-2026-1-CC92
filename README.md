@@ -25,6 +25,13 @@ El dataset utilizado es **TMDB 5000 Movies**, disponible publicamente en Kaggle 
 
 Para el modelo final se construyo una variable objetivo llamada `main_genre`, tomando el primer genero registrado como genero principal. Debido al desbalance de clases, la modelizacion se enfoco en los seis generos mas representativos: **Drama, Comedy, Action, Adventure, Horror y Crime**.
 
+Asegúrate de que los archivos app.py, modelo_nlp.pkl y datos_test.csv estén en la misma carpeta. En tu terminal (con el entorno activado), ejecuta:
+
+streamlit run app.py
+
+
+Se abrirá automáticamente una pestaña en tu navegador web local (generalmente en http://localhost:8501)
+
 ## Conclusiones
 
 El trabajo demostro que es posible construir un modelo de clasificacion de genero a partir de texto usando NLP. El pipeline final incluyo limpieza de datos, normalizacion textual, enriquecimiento del texto con `title`, `tagline`, `overview`, `keywords` y `production_companies`, vectorizacion TF-IDF y comparacion de modelos supervisados.
